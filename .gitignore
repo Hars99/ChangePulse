@@ -1,0 +1,29 @@
+# Secrets and local environments
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+.next/
+out/
+dist/
+coverage/
+htmlcov/
+*.log
+*.db
+*.sqlite3
+*.tsbuildinfo
+.DS_Store
+.vscode/
+.idea/
+# Local persistent state and evaluation outputs
+data/
+artifacts/
+reports/generated/
